@@ -1,0 +1,56 @@
+/* Basic Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Simple, readable font */
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    /* Full viewport height */
+}
+
+/* Card Hover Effect - Simple */
+.card {
+    transition: transform 0.3s;
+    border-color: #ffc107;
+    /* Warning color to match theme */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Navbar Customization */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #ffc107 !important;
+    /* Yellow/Gold color */
+}
+
+/* Button Customization */
+.btn-primary {
+    background-color: #6f4e37;
+    /* Coffee brown */
+    border-color: #6f4e37;
+}
+
+.btn-primary:hover {
+    background-color: #5a3e2b;
+    border-color: #5a3e2b;
+}
